@@ -1,6 +1,6 @@
 ### Welcome to the Why-Video- A Detailed Guide wiki!
 
-Abstract ----------------------------- 2
+[Abstract](https://github.com/redoz94/Why-Video---A-Detailed-Guide/wiki/Abstract)
 
 Understanding the challenges faced by L&D departments today ------------------ 4
 
