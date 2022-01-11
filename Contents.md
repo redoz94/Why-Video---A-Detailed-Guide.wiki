@@ -1,7 +1,5 @@
 ### Welcome to the Why-Video- A Detailed Guide wiki!
 
-# Contents
-
 Abstract ----------------------------- 2
 
 Understanding the challenges faced by L&D departments today ------------------ 4
