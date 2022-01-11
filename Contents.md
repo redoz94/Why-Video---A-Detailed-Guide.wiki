@@ -2,11 +2,11 @@
 
 [Abstract](https://github.com/redoz94/Why-Video---A-Detailed-Guide/wiki/Abstract)
 
-Understanding the challenges faced by L&D departments today ------------------ 4
+Understanding the challenges faced by L&D departments today  
 
-Video Streaming in L&D today --------------------------------------------------- 5
+Video Streaming in L&D today  
 
-Overcoming L&D challenges with Enterprise Video Content Management Systems one step at a time --------------- 6
+Overcoming L&D challenges with Enterprise Video Content Management Systems one step at a time  
 
-VIDIZMO - THe Ultimate System for Video Content Management ----------------------------------------------------- 8
+VIDIZMO - THe Ultimate System for Video Content Management  
 
